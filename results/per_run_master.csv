@@ -1,0 +1,166 @@
+detector,run,condition,param,T,w,pH,rpm,event,detect,latency,state
+CUSUM_resid,D-500-pH63-a,C-D-3.5-60-pH6.3-500,"(5, np.float64(4.5))",60,3.5,6.3,500,2.5,,,Partially protected
+CUSUM_resid,D-500-pH63-b,C-D-3.5-60-pH6.3-500,"(5, np.float64(4.5))",60,3.5,6.3,500,2.5,17.0,14.5,Partially protected
+CUSUM_resid,D-500-pH63-c,C-D-3.5-60-pH6.3-500,"(5, np.float64(4.5))",60,3.5,6.3,500,2.0,18.0,16.0,Partially protected
+CUSUM_resid,D-500-pH65-a,C-D-3.5-60-pH6.5-500,"(5, np.float64(4.5))",60,3.5,6.5,500,2.0,10.0,8.0,Protected
+CUSUM_resid,D-500-pH65-b,C-D-3.5-60-pH6.5-500,"(5, np.float64(4.5))",60,3.5,6.5,500,1.0,10.0,9.0,Partially protected
+CUSUM_resid,D-1000-b,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(13.5))",60,3.5,6.8,1000,1.5,6.0,4.5,Protected
+CUSUM_resid,D-1000-rep1,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(13.5))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+CUSUM_resid,D-1000-rep2,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(13.5))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+CUSUM_resid,D-1000-rep3,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(13.5))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+CUSUM_resid,D-2000-a,C-D-3.5-60-pH6.8-2000,"(5, np.float64(4.5))",60,3.5,6.8,2000,1.5,5.0,3.5,Protected
+CUSUM_resid,D-500-a,C-D-3.5-60-pH6.8-500,"(5, np.float64(4.5))",60,3.5,6.8,500,2.0,10.0,8.0,Partially protected
+CUSUM_resid,D-500-b,C-D-3.5-60-pH6.8-500,"(5, np.float64(4.5))",60,3.5,6.8,500,2.0,6.0,4.0,Protected
+CUSUM_resid,D-500-c,C-D-3.5-60-pH6.8-500,"(5, np.float64(4.5))",60,3.5,6.8,500,2.0,5.0,3.0,Protected
+CUSUM_resid,D-500-d,C-D-3.5-60-pH6.8-500,"(5, np.float64(4.5))",60,3.5,6.8,500,2.0,6.0,4.0,Protected
+CUSUM_resid,S-N-1.0-40,C-S-1.0-40-pH6.3,"(0.25, np.float64(9.5))",40,1.0,6.3,0,1.0,5.0,4.0,Partially protected
+CUSUM_resid,S-A-1.0-40,C-S-1.0-40-pH6.8p,"(0.25, np.float64(9.5))",40,1.0,6.8,0,0.0,1.0,1.0,Partially protected
+CUSUM_resid,S-N-1.0-60,C-S-1.0-60-pH6.3,"(5, np.float64(4.5))",60,1.0,6.3,0,2.0,,,Partially protected
+CUSUM_resid,S-A-1.0-60,C-S-1.0-60-pH6.8p,"(5, np.float64(4.5))",60,1.0,6.8,0,2.0,12.0,10.0,Partially protected
+CUSUM_resid,S-A-1.0-80,C-S-1.0-80-pH6.8p,"(0.25, np.float64(9.5))",80,1.0,6.8,0,1.0,5.0,4.0,Protected
+CUSUM_resid,S-B-10-40,C-S-10-40-pHunk,"(0.25, np.float64(9.5))",40,10.0,6.8,0,1.0,5.0,4.0,Partially protected
+CUSUM_resid,S-B-10-60,C-S-10-60-pHunk,"(5, np.float64(4.5))",60,10.0,6.8,0,3.0,6.0,3.0,Partially protected
+CUSUM_resid,S-B-10-80,C-S-10-80-pHunk,"(0.25, np.float64(9.5))",80,10.0,6.8,0,3.0,4.0,1.0,Protected
+CUSUM_resid,S-N-10.0-40,C-S-10.0-40-pH6.3,"(5, np.float64(4.5))",40,10.0,6.3,0,2.0,18.0,16.0,Partially protected
+CUSUM_resid,S-A-10.0-40,C-S-10.0-40-pH6.8p,"(5, np.float64(4.5))",40,10.0,6.8,0,2.0,8.0,6.0,Protected
+CUSUM_resid,S-N-10.0-60,C-S-10.0-60-pH6.3,"(5, np.float64(4.5))",60,10.0,6.3,0,2.0,10.0,8.0,Protected
+CUSUM_resid,S-A-10.0-60,C-S-10.0-60-pH6.8p,"(5, np.float64(4.5))",60,10.0,6.8,0,2.0,6.0,4.0,Protected
+CUSUM_resid,S-A-10.0-80,C-S-10.0-80-pH6.8p,"(0.25, np.float64(9.5))",80,10.0,6.8,0,2.0,2.0,0.0,Protected
+CUSUM_resid,S-N-3.5-40,C-S-3.5-40-pH6.3,"(5, np.float64(4.5))",40,3.5,6.3,0,2.0,,,Partially protected
+CUSUM_resid,S-A-3.5-40,C-S-3.5-40-pH6.8p,"(0.25, np.float64(9.5))",40,3.5,6.8,0,0.0,0.0,0.0,Partially protected
+CUSUM_resid,S-C-3.5-60-pH6.3,C-S-3.5-60-pH6.3,"(5, np.float64(4.5))",60,3.5,6.3,0,3.0,20.0,17.0,Partially protected
+CUSUM_resid,S-N-3.5-60,C-S-3.5-60-pH6.3,"(5, np.float64(4.5))",60,3.5,6.3,0,2.0,16.0,14.0,Partially protected
+CUSUM_resid,S-A-3.5-60,C-S-3.5-60-pH6.8p,"(5, np.float64(4.5))",60,3.5,6.8,0,2.0,8.0,6.0,Partially protected
+CUSUM_resid,S-A-3.5-80,C-S-3.5-80-pH6.8p,"(0.25, np.float64(9.5))",80,3.5,6.8,0,2.0,4.0,2.0,Protected
+EWMA_resid,D-500-pH63-a,C-D-3.5-60-pH6.3-500,"(0.5, np.float64(9.0))",60,3.5,6.3,500,2.5,18.0,15.5,Partially protected
+EWMA_resid,D-500-pH63-b,C-D-3.5-60-pH6.3-500,"(0.5, np.float64(9.0))",60,3.5,6.3,500,2.5,15.0,12.5,Partially protected
+EWMA_resid,D-500-pH63-c,C-D-3.5-60-pH6.3-500,"(0.5, np.float64(9.0))",60,3.5,6.3,500,2.0,16.0,14.0,Partially protected
+EWMA_resid,D-500-pH65-a,C-D-3.5-60-pH6.5-500,"(0.5, np.float64(9.0))",60,3.5,6.5,500,2.0,10.0,8.0,Protected
+EWMA_resid,D-500-pH65-b,C-D-3.5-60-pH6.5-500,"(0.5, np.float64(9.0))",60,3.5,6.5,500,1.0,10.0,9.0,Partially protected
+EWMA_resid,D-1000-b,C-D-3.5-60-pH6.8-1000,"(0.4, np.float64(8.25))",60,3.5,6.8,1000,1.5,6.0,4.5,Protected
+EWMA_resid,D-1000-rep1,C-D-3.5-60-pH6.8-1000,"(0.4, np.float64(8.25))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+EWMA_resid,D-1000-rep2,C-D-3.5-60-pH6.8-1000,"(0.4, np.float64(8.25))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+EWMA_resid,D-1000-rep3,C-D-3.5-60-pH6.8-1000,"(0.4, np.float64(8.25))",60,3.5,6.8,1000,2.0,6.0,4.0,Partially protected
+EWMA_resid,D-2000-a,C-D-3.5-60-pH6.8-2000,"(0.5, np.float64(9.0))",60,3.5,6.8,2000,1.5,5.0,3.5,Protected
+EWMA_resid,D-500-a,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(9.0))",60,3.5,6.8,500,2.0,10.0,8.0,Partially protected
+EWMA_resid,D-500-b,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(9.0))",60,3.5,6.8,500,2.0,6.0,4.0,Protected
+EWMA_resid,D-500-c,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(9.0))",60,3.5,6.8,500,2.0,5.0,3.0,Protected
+EWMA_resid,D-500-d,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(9.0))",60,3.5,6.8,500,2.0,6.0,4.0,Protected
+EWMA_resid,S-N-1.0-40,C-S-1.0-40-pH6.3,"(0.5, np.float64(9.0))",40,1.0,6.3,0,1.0,,,Partially protected
+EWMA_resid,S-A-1.0-40,C-S-1.0-40-pH6.8p,"(0.5, np.float64(9.0))",40,1.0,6.8,0,0.0,2.0,2.0,Partially protected
+EWMA_resid,S-N-1.0-60,C-S-1.0-60-pH6.3,"(0.5, np.float64(9.0))",60,1.0,6.3,0,2.0,,,Partially protected
+EWMA_resid,S-A-1.0-60,C-S-1.0-60-pH6.8p,"(0.5, np.float64(9.0))",60,1.0,6.8,0,2.0,12.0,10.0,Partially protected
+EWMA_resid,S-A-1.0-80,C-S-1.0-80-pH6.8p,"(0.5, np.float64(9.0))",80,1.0,6.8,0,1.0,5.0,4.0,Protected
+EWMA_resid,S-B-10-40,C-S-10-40-pHunk,"(0.5, np.float64(9.0))",40,10.0,6.8,0,1.0,7.0,6.0,Partially protected
+EWMA_resid,S-B-10-60,C-S-10-60-pHunk,"(0.5, np.float64(9.0))",60,10.0,6.8,0,3.0,6.0,3.0,Partially protected
+EWMA_resid,S-B-10-80,C-S-10-80-pHunk,"(0.5, np.float64(9.0))",80,10.0,6.8,0,3.0,4.0,1.0,Protected
+EWMA_resid,S-N-10.0-40,C-S-10.0-40-pH6.3,"(0.5, np.float64(9.0))",40,10.0,6.3,0,2.0,16.0,14.0,Partially protected
+EWMA_resid,S-A-10.0-40,C-S-10.0-40-pH6.8p,"(0.5, np.float64(9.0))",40,10.0,6.8,0,2.0,7.0,5.0,Protected
+EWMA_resid,S-N-10.0-60,C-S-10.0-60-pH6.3,"(0.5, np.float64(9.0))",60,10.0,6.3,0,2.0,10.0,8.0,Protected
+EWMA_resid,S-A-10.0-60,C-S-10.0-60-pH6.8p,"(0.5, np.float64(9.0))",60,10.0,6.8,0,2.0,6.0,4.0,Protected
+EWMA_resid,S-A-10.0-80,C-S-10.0-80-pH6.8p,"(0.4, np.float64(6.0))",80,10.0,6.8,0,2.0,3.0,1.0,Protected
+EWMA_resid,S-N-3.5-40,C-S-3.5-40-pH6.3,"(0.5, np.float64(9.0))",40,3.5,6.3,0,2.0,,,Partially protected
+EWMA_resid,S-A-3.5-40,C-S-3.5-40-pH6.8p,"(0.5, np.float64(9.0))",40,3.5,6.8,0,0.0,0.0,0.0,Partially protected
+EWMA_resid,S-C-3.5-60-pH6.3,C-S-3.5-60-pH6.3,"(0.5, np.float64(9.0))",60,3.5,6.3,0,3.0,18.0,15.0,Partially protected
+EWMA_resid,S-N-3.5-60,C-S-3.5-60-pH6.3,"(0.5, np.float64(9.0))",60,3.5,6.3,0,2.0,14.0,12.0,Partially protected
+EWMA_resid,S-A-3.5-60,C-S-3.5-60-pH6.8p,"(0.5, np.float64(9.0))",60,3.5,6.8,0,2.0,7.0,5.0,Partially protected
+EWMA_resid,S-A-3.5-80,C-S-3.5-80-pH6.8p,"(0.5, np.float64(9.0))",80,3.5,6.8,0,2.0,4.0,2.0,Protected
+BOCPD_resid,D-500-pH63-a,C-D-3.5-60-pH6.3-500,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+BOCPD_resid,D-500-pH63-b,C-D-3.5-60-pH6.3-500,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+BOCPD_resid,D-500-pH63-c,C-D-3.5-60-pH6.3-500,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.3,500,2.0,8.0,6.0,Partially protected
+BOCPD_resid,D-500-pH65-a,C-D-3.5-60-pH6.5-500,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.5,500,2.0,5.0,3.0,Protected
+BOCPD_resid,D-500-pH65-b,C-D-3.5-60-pH6.5-500,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.5,500,1.0,6.0,5.0,Partially protected
+BOCPD_resid,D-1000-b,C-D-3.5-60-pH6.8-1000,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,1000,1.5,5.0,3.5,Protected
+BOCPD_resid,D-1000-rep1,C-D-3.5-60-pH6.8-1000,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,1000,2.0,4.0,2.0,Partially protected
+BOCPD_resid,D-1000-rep2,C-D-3.5-60-pH6.8-1000,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,1000,2.0,,,Partially protected
+BOCPD_resid,D-1000-rep3,C-D-3.5-60-pH6.8-1000,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,1000,2.0,5.0,3.0,Partially protected
+BOCPD_resid,D-2000-a,C-D-3.5-60-pH6.8-2000,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.8,2000,1.5,3.0,1.5,Protected
+BOCPD_resid,D-500-a,C-D-3.5-60-pH6.8-500,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,500,2.0,5.0,3.0,Partially protected
+BOCPD_resid,D-500-b,C-D-3.5-60-pH6.8-500,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+BOCPD_resid,D-500-c,C-D-3.5-60-pH6.8-500,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+BOCPD_resid,D-500-d,C-D-3.5-60-pH6.8-500,"(0.125, 0.0, 1.0, 2.0, 2.0)",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+BOCPD_resid,S-N-1.0-40,C-S-1.0-40-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,1.0,6.3,0,1.0,,,Partially protected
+BOCPD_resid,S-A-1.0-40,C-S-1.0-40-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,1.0,6.8,0,0.0,,,Partially protected
+BOCPD_resid,S-N-1.0-60,C-S-1.0-60-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,1.0,6.3,0,2.0,8.0,6.0,Partially protected
+BOCPD_resid,S-A-1.0-60,C-S-1.0-60-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,1.0,6.8,0,2.0,6.0,4.0,Partially protected
+BOCPD_resid,S-A-1.0-80,C-S-1.0-80-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",80,1.0,6.8,0,1.0,,,Protected
+BOCPD_resid,S-B-10-40,C-S-10-40-pHunk,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,10.0,6.8,0,1.0,,,Partially protected
+BOCPD_resid,S-B-10-60,C-S-10-60-pHunk,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,10.0,6.8,0,3.0,,,Partially protected
+BOCPD_resid,S-B-10-80,C-S-10-80-pHunk,"(0.125, 0.0, 1.0, 2.0, 4.0)",80,10.0,6.8,0,3.0,,,Protected
+BOCPD_resid,S-N-10.0-40,C-S-10.0-40-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,10.0,6.3,0,2.0,8.0,6.0,Partially protected
+BOCPD_resid,S-A-10.0-40,C-S-10.0-40-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,10.0,6.8,0,2.0,7.0,5.0,Protected
+BOCPD_resid,S-N-10.0-60,C-S-10.0-60-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,10.0,6.3,0,2.0,6.0,4.0,Protected
+BOCPD_resid,S-A-10.0-60,C-S-10.0-60-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,10.0,6.8,0,2.0,,,Protected
+BOCPD_resid,S-A-10.0-80,C-S-10.0-80-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",80,10.0,6.8,0,2.0,,,Protected
+BOCPD_resid,S-N-3.5-40,C-S-3.5-40-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,3.5,6.3,0,2.0,10.0,8.0,Partially protected
+BOCPD_resid,S-A-3.5-40,C-S-3.5-40-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",40,3.5,6.8,0,0.0,,,Partially protected
+BOCPD_resid,S-C-3.5-60-pH6.3,C-S-3.5-60-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.3,0,3.0,12.0,9.0,Partially protected
+BOCPD_resid,S-N-3.5-60,C-S-3.5-60-pH6.3,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.3,0,2.0,8.0,6.0,Partially protected
+BOCPD_resid,S-A-3.5-60,C-S-3.5-60-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",60,3.5,6.8,0,2.0,6.0,4.0,Partially protected
+BOCPD_resid,S-A-3.5-80,C-S-3.5-80-pH6.8p,"(0.125, 0.0, 1.0, 2.0, 4.0)",80,3.5,6.8,0,2.0,,,Protected
+CUSUM_raw,D-500-pH63-a,C-D-3.5-60-pH6.3-500,"(0.25, np.float64(2.0))",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+CUSUM_raw,D-500-pH63-b,C-D-3.5-60-pH6.3-500,"(0.25, np.float64(2.0))",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+CUSUM_raw,D-500-pH63-c,C-D-3.5-60-pH6.3-500,"(0.25, np.float64(2.0))",60,3.5,6.3,500,2.0,8.0,6.0,Partially protected
+CUSUM_raw,D-500-pH65-a,C-D-3.5-60-pH6.5-500,"(0.25, np.float64(2.0))",60,3.5,6.5,500,2.0,4.0,2.0,Protected
+CUSUM_raw,D-500-pH65-b,C-D-3.5-60-pH6.5-500,"(0.25, np.float64(2.0))",60,3.5,6.5,500,1.0,4.0,3.0,Partially protected
+CUSUM_raw,D-1000-b,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(1.5))",60,3.5,6.8,1000,1.5,3.0,1.5,Protected
+CUSUM_raw,D-1000-rep1,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(1.5))",60,3.5,6.8,1000,2.0,3.0,1.0,Partially protected
+CUSUM_raw,D-1000-rep2,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(1.5))",60,3.5,6.8,1000,2.0,3.0,1.0,Partially protected
+CUSUM_raw,D-1000-rep3,C-D-3.5-60-pH6.8-1000,"(0.25, np.float64(1.5))",60,3.5,6.8,1000,2.0,3.0,1.0,Partially protected
+CUSUM_raw,D-2000-a,C-D-3.5-60-pH6.8-2000,"(0.25, np.float64(2.0))",60,3.5,6.8,2000,1.5,3.0,1.5,Protected
+CUSUM_raw,D-500-a,C-D-3.5-60-pH6.8-500,"(0.25, np.float64(2.0))",60,3.5,6.8,500,2.0,6.0,4.0,Partially protected
+CUSUM_raw,D-500-b,C-D-3.5-60-pH6.8-500,"(0.25, np.float64(2.0))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+CUSUM_raw,D-500-c,C-D-3.5-60-pH6.8-500,"(0.25, np.float64(2.0))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+CUSUM_raw,D-500-d,C-D-3.5-60-pH6.8-500,"(0.25, np.float64(2.0))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+CUSUM_raw,S-N-1.0-40,C-S-1.0-40-pH6.3,"(0.25, np.float64(2.0))",40,1.0,6.3,0,1.0,10.0,9.0,Partially protected
+CUSUM_raw,S-A-1.0-40,C-S-1.0-40-pH6.8p,"(0.25, np.float64(2.0))",40,1.0,6.8,0,0.0,6.0,6.0,Partially protected
+CUSUM_raw,S-N-1.0-60,C-S-1.0-60-pH6.3,"(0.25, np.float64(2.0))",60,1.0,6.3,0,2.0,5.0,3.0,Partially protected
+CUSUM_raw,S-A-1.0-60,C-S-1.0-60-pH6.8p,"(0.25, np.float64(2.0))",60,1.0,6.8,0,2.0,5.0,3.0,Partially protected
+CUSUM_raw,S-A-1.0-80,C-S-1.0-80-pH6.8p,"(0.25, np.float64(2.0))",80,1.0,6.8,0,1.0,3.0,2.0,Protected
+CUSUM_raw,S-B-10-40,C-S-10-40-pHunk,"(0.25, np.float64(2.0))",40,10.0,6.8,0,1.0,3.0,2.0,Partially protected
+CUSUM_raw,S-B-10-60,C-S-10-60-pHunk,"(0.25, np.float64(2.0))",60,10.0,6.8,0,3.0,5.0,2.0,Partially protected
+CUSUM_raw,S-B-10-80,C-S-10-80-pHunk,"(0.25, np.float64(2.0))",80,10.0,6.8,0,3.0,5.0,2.0,Protected
+CUSUM_raw,S-N-10.0-40,C-S-10.0-40-pH6.3,"(0.25, np.float64(2.0))",40,10.0,6.3,0,2.0,8.0,6.0,Partially protected
+CUSUM_raw,S-A-10.0-40,C-S-10.0-40-pH6.8p,"(0.25, np.float64(2.0))",40,10.0,6.8,0,2.0,6.0,4.0,Protected
+CUSUM_raw,S-N-10.0-60,C-S-10.0-60-pH6.3,"(0.25, np.float64(2.0))",60,10.0,6.3,0,2.0,6.0,4.0,Protected
+CUSUM_raw,S-A-10.0-60,C-S-10.0-60-pH6.8p,"(0.25, np.float64(2.0))",60,10.0,6.8,0,2.0,6.0,4.0,Protected
+CUSUM_raw,S-A-10.0-80,C-S-10.0-80-pH6.8p,"(0.25, np.float64(2.0))",80,10.0,6.8,0,2.0,3.0,1.0,Protected
+CUSUM_raw,S-N-3.5-40,C-S-3.5-40-pH6.3,"(0.25, np.float64(2.0))",40,3.5,6.3,0,2.0,8.0,6.0,Partially protected
+CUSUM_raw,S-A-3.5-40,C-S-3.5-40-pH6.8p,"(0.25, np.float64(2.0))",40,3.5,6.8,0,0.0,6.0,6.0,Partially protected
+CUSUM_raw,S-C-3.5-60-pH6.3,C-S-3.5-60-pH6.3,"(0.25, np.float64(2.0))",60,3.5,6.3,0,3.0,10.0,7.0,Partially protected
+CUSUM_raw,S-N-3.5-60,C-S-3.5-60-pH6.3,"(0.25, np.float64(2.0))",60,3.5,6.3,0,2.0,6.0,4.0,Partially protected
+CUSUM_raw,S-A-3.5-60,C-S-3.5-60-pH6.8p,"(0.25, np.float64(2.0))",60,3.5,6.8,0,2.0,6.0,4.0,Partially protected
+CUSUM_raw,S-A-3.5-80,C-S-3.5-80-pH6.8p,"(0.25, np.float64(2.0))",80,3.5,6.8,0,2.0,4.0,2.0,Protected
+EWMA_raw,D-500-pH63-a,C-D-3.5-60-pH6.3-500,"(0.4, np.float64(1.75))",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+EWMA_raw,D-500-pH63-b,C-D-3.5-60-pH6.3-500,"(0.4, np.float64(1.75))",60,3.5,6.3,500,2.5,8.0,5.5,Partially protected
+EWMA_raw,D-500-pH63-c,C-D-3.5-60-pH6.3-500,"(0.4, np.float64(1.75))",60,3.5,6.3,500,2.0,8.0,6.0,Partially protected
+EWMA_raw,D-500-pH65-a,C-D-3.5-60-pH6.5-500,"(0.5, np.float64(1.75))",60,3.5,6.5,500,2.0,4.0,2.0,Protected
+EWMA_raw,D-500-pH65-b,C-D-3.5-60-pH6.5-500,"(0.5, np.float64(1.75))",60,3.5,6.5,500,1.0,4.0,3.0,Partially protected
+EWMA_raw,D-1000-b,C-D-3.5-60-pH6.8-1000,"(0.3, np.float64(1.25))",60,3.5,6.8,1000,1.5,4.0,2.5,Protected
+EWMA_raw,D-1000-rep1,C-D-3.5-60-pH6.8-1000,"(0.3, np.float64(1.25))",60,3.5,6.8,1000,2.0,4.0,2.0,Partially protected
+EWMA_raw,D-1000-rep2,C-D-3.5-60-pH6.8-1000,"(0.3, np.float64(1.25))",60,3.5,6.8,1000,2.0,4.0,2.0,Partially protected
+EWMA_raw,D-1000-rep3,C-D-3.5-60-pH6.8-1000,"(0.3, np.float64(1.25))",60,3.5,6.8,1000,2.0,4.0,2.0,Partially protected
+EWMA_raw,D-2000-a,C-D-3.5-60-pH6.8-2000,"(0.5, np.float64(1.75))",60,3.5,6.8,2000,1.5,3.0,1.5,Protected
+EWMA_raw,D-500-a,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(1.75))",60,3.5,6.8,500,2.0,8.0,6.0,Partially protected
+EWMA_raw,D-500-b,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(1.75))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+EWMA_raw,D-500-c,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(1.75))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+EWMA_raw,D-500-d,C-D-3.5-60-pH6.8-500,"(0.5, np.float64(1.75))",60,3.5,6.8,500,2.0,4.0,2.0,Protected
+EWMA_raw,S-N-1.0-40,C-S-1.0-40-pH6.3,"(0.1, np.float64(1.0))",40,1.0,6.3,0,1.0,12.0,11.0,Partially protected
+EWMA_raw,S-A-1.0-40,C-S-1.0-40-pH6.8p,"(0.1, np.float64(1.0))",40,1.0,6.8,0,0.0,6.0,6.0,Partially protected
+EWMA_raw,S-N-1.0-60,C-S-1.0-60-pH6.3,"(0.1, np.float64(1.0))",60,1.0,6.3,0,2.0,6.0,4.0,Partially protected
+EWMA_raw,S-A-1.0-60,C-S-1.0-60-pH6.8p,"(0.5, np.float64(1.75))",60,1.0,6.8,0,2.0,5.0,3.0,Partially protected
+EWMA_raw,S-A-1.0-80,C-S-1.0-80-pH6.8p,"(0.5, np.float64(1.75))",80,1.0,6.8,0,1.0,3.0,2.0,Protected
+EWMA_raw,S-B-10-40,C-S-10-40-pHunk,"(0.5, np.float64(1.75))",40,10.0,6.8,0,1.0,3.0,2.0,Partially protected
+EWMA_raw,S-B-10-60,C-S-10-60-pHunk,"(0.5, np.float64(1.75))",60,10.0,6.8,0,3.0,5.0,2.0,Partially protected
+EWMA_raw,S-B-10-80,C-S-10-80-pHunk,"(0.5, np.float64(1.75))",80,10.0,6.8,0,3.0,5.0,2.0,Protected
+EWMA_raw,S-N-10.0-40,C-S-10.0-40-pH6.3,"(0.1, np.float64(1.0))",40,10.0,6.3,0,2.0,8.0,6.0,Partially protected
+EWMA_raw,S-A-10.0-40,C-S-10.0-40-pH6.8p,"(0.1, np.float64(1.0))",40,10.0,6.8,0,2.0,7.0,5.0,Protected
+EWMA_raw,S-N-10.0-60,C-S-10.0-60-pH6.3,"(0.1, np.float64(1.0))",60,10.0,6.3,0,2.0,8.0,6.0,Protected
+EWMA_raw,S-A-10.0-60,C-S-10.0-60-pH6.8p,"(0.1, np.float64(1.0))",60,10.0,6.8,0,2.0,7.0,5.0,Protected
+EWMA_raw,S-A-10.0-80,C-S-10.0-80-pH6.8p,"(0.5, np.float64(1.75))",80,10.0,6.8,0,2.0,4.0,2.0,Protected
+EWMA_raw,S-N-3.5-40,C-S-3.5-40-pH6.3,"(0.1, np.float64(1.0))",40,3.5,6.3,0,2.0,8.0,6.0,Partially protected
+EWMA_raw,S-A-3.5-40,C-S-3.5-40-pH6.8p,"(0.1, np.float64(1.0))",40,3.5,6.8,0,0.0,6.0,6.0,Partially protected
+EWMA_raw,S-C-3.5-60-pH6.3,C-S-3.5-60-pH6.3,"(0.1, np.float64(1.0))",60,3.5,6.3,0,3.0,10.0,7.0,Partially protected
+EWMA_raw,S-N-3.5-60,C-S-3.5-60-pH6.3,"(0.1, np.float64(1.0))",60,3.5,6.3,0,2.0,8.0,6.0,Partially protected
+EWMA_raw,S-A-3.5-60,C-S-3.5-60-pH6.8p,"(0.1, np.float64(1.0))",60,3.5,6.8,0,2.0,7.0,5.0,Partially protected
+EWMA_raw,S-A-3.5-80,C-S-3.5-80-pH6.8p,"(0.5, np.float64(1.75))",80,3.5,6.8,0,2.0,4.0,2.0,Protected

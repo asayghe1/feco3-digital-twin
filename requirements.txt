@@ -1,0 +1,8 @@
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.6
+openpyxl>=3.1
+# Required only for the GRU data-only reference (src/gru.py).
+# Omit this line if you do not need to reproduce the GRU baseline.
+torch>=2.0

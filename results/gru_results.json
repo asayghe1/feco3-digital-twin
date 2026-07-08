@@ -1,0 +1,248 @@
+{
+  "GRU": {
+    "detector": "GRU",
+    "n": 33,
+    "hit_rate": 1.0,
+    "n_hit": 33,
+    "median_lat": 0.0,
+    "iqr": [
+      0.0,
+      1.0
+    ],
+    "far": 0.01639344262295082,
+    "missed": 0
+  },
+  "per_run": {
+    "D-500-pH63-a": {
+      "event": 2.5,
+      "detect": 3.0,
+      "latency": 0.5,
+      "pre_alarm": 0,
+      "pre_hours": 2.5
+    },
+    "D-500-pH63-b": {
+      "event": 2.5,
+      "detect": 3.0,
+      "latency": 0.5,
+      "pre_alarm": 0,
+      "pre_hours": 2.5
+    },
+    "D-500-pH63-c": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-500-pH65-a": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-500-pH65-b": {
+      "event": 1.0,
+      "detect": 2.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 1.0
+    },
+    "D-1000-rep1": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-1000-rep2": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-1000-rep3": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-1000-b": {
+      "event": 1.5,
+      "detect": 2.0,
+      "latency": 0.5,
+      "pre_alarm": 0,
+      "pre_hours": 1.5
+    },
+    "D-2000-a": {
+      "event": 1.5,
+      "detect": 1.5,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 1.5
+    },
+    "D-500-a": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-500-b": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-500-c": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "D-500-d": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-N-1.0-40": {
+      "event": 1.0,
+      "detect": 3.0,
+      "latency": 2.0,
+      "pre_alarm": 0,
+      "pre_hours": 1.0
+    },
+    "S-A-1.0-40": {
+      "event": 0.0,
+      "detect": 0.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 0.0
+    },
+    "S-N-1.0-60": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-1.0-60": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-1.0-80": {
+      "event": 1.0,
+      "detect": 1.0,
+      "latency": 0.0,
+      "pre_alarm": 1,
+      "pre_hours": 1.0
+    },
+    "S-B-10-40": {
+      "event": 1.0,
+      "detect": 1.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 1.0
+    },
+    "S-B-10-60": {
+      "event": 3.0,
+      "detect": 3.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 3.0
+    },
+    "S-B-10-80": {
+      "event": 3.0,
+      "detect": 3.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 3.0
+    },
+    "S-N-10.0-40": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-10.0-40": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-N-10.0-60": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-10.0-60": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-10.0-80": {
+      "event": 2.0,
+      "detect": 2.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-N-3.5-40": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-3.5-40": {
+      "event": 0.0,
+      "detect": 0.0,
+      "latency": 0.0,
+      "pre_alarm": 0,
+      "pre_hours": 0.0
+    },
+    "S-N-3.5-60": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-C-3.5-60-pH6.3": {
+      "event": 3.0,
+      "detect": 4.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 3.0
+    },
+    "S-A-3.5-60": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    },
+    "S-A-3.5-80": {
+      "event": 2.0,
+      "detect": 3.0,
+      "latency": 1.0,
+      "pre_alarm": 0,
+      "pre_hours": 2.0
+    }
+  }
+}
